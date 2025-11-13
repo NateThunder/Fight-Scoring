@@ -1,0 +1,17 @@
+.welcome-section {
+  text-align: center; /* centers the text horizontally */
+}
+
+
+.welcome-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  letter-spacing: 0.04em;
+}
+
+.welcome-body {
+  line-height: 1.7;
+  color: #ffffff;
+  margin-bottom: 0.75rem;
+}
